@@ -1,9 +1,10 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "critical": false,
   "changelog": [
-    "Rettet fejl der forhindrede et nyt spil i at starte",
-    "Kameraet sidder nu bag spillerens hoved og kan ikke ende over eller bag en væg"
+    "Skivens midte findes nu automatisk ud fra modellen, så sigtet sidder på skiven og ikke i loftet",
+    "Nyt kamera over skulderen, så hovedet ikke er i vejen",
+    "/dartcalib viser nu den fundne midte med en prik"
   ],
   "download": "https://komadev.dk"
 }
