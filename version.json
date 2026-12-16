@@ -1,11 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "critical": false,
   "changelog": [
-    "Spilleren går ikke længere gennem væggen bag skiven: skivens forside findes automatisk og kastelinjen rykkes ind hvis en væg er for tæt på",
-    "Ny realistisk tavle: kridt-scoreboard i træramme med styrke- og rolig-hånd-måler",
-    "Pile der løber ud på tid sidder ikke længere i bullseye",
-    "Diverse fejlrettelser"
+    "Rettet fejl der forhindrede et nyt spil i at starte",
+    "Kameraet sidder nu bag spillerens hoved og kan ikke ende over eller bag en væg"
   ],
   "download": "https://komadev.dk"
 }
