@@ -1,10 +1,8 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "critical": false,
   "changelog": [
-    "Skivens midte findes nu automatisk ud fra modellen, så sigtet sidder på skiven og ikke i loftet",
-    "Nyt kamera over skulderen, så hovedet ikke er i vejen",
-    "/dartcalib viser nu den fundne midte med en prik"
+    "Pilene sidder nu med spidsen ind i skiven i stedet for at hænge ned langs den"
   ],
   "download": "https://komadev.dk"
 }
