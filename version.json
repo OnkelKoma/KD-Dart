@@ -1,5 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "critical": false,
-  "changelog": ["Første udgivelse"]
+  "changelog": [
+    "Spilleren går ikke længere gennem væggen bag skiven: skivens forside findes automatisk og kastelinjen rykkes ind hvis en væg er for tæt på",
+    "Ny realistisk tavle: kridt-scoreboard i træramme med styrke- og rolig-hånd-måler",
+    "Pile der løber ud på tid sidder ikke længere i bullseye",
+    "Diverse fejlrettelser"
+  ],
+  "download": "https://komadev.dk"
 }
